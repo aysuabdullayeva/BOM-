@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diger seh</title>
+</head>
+<body>
+    <h1>Diger sehife</h1>
+<a href="./file1.html" target="_blank">Ana sehifeye kec</a>
+<button id="btn">ana sehifeye kecmek ucun klikle</button>
+
+
+<script>
+let btn = document.getElementById("btn")
+
+btn.addEventListener("click", ()=>{
+    // window.location.href="./file1.html"
+    window.history.back()
+    // window.history.forward()
+
+})
+
+</script>
+
+</body>
+</html>
